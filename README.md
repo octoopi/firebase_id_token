@@ -1,3 +1,7 @@
+# Octoopi fork
+
+> Forked this to allow updating dependencies in our projects.
+
 # Ruby Firebase ID Token verifier
 
 [![Actions Status](https://github.com/fschuindt/firebase_id_token/workflows/Test/badge.svg?branch=master)](https://github.com/fschuindt/firebase_id_token/actions?query=workflow%3ATest)
