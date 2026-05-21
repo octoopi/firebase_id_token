@@ -1,6 +1,8 @@
 # Octoopi fork
 
-> Forked this to allow updating dependencies in our projects.
+> Maintained fork of [fschuindt/firebase_id_token](https://github.com/fschuindt/firebase_id_token). The upstream gem has been unmaintained since 2023; this fork keeps it current with modern Ruby releases and updated `jwt` / `httparty` dependencies.
+>
+> Released under the original MIT license. No support is offered. If you depend on it, pin to an annotated tag (e.g. `v3.1.0-octoopi`) rather than a branch.
 
 # Ruby Firebase ID Token verifier
 
