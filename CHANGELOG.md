@@ -8,6 +8,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Nothing.
 
+## [3.1.0] - 2026-05-20
+
+### Changed
+- Widened `jwt` constraint to `>= 2.7, < 4.0` to allow jwt 3.x.
+- Bumped supported Ruby to 3.3.11 (matches Heroku's latest stable patch release).
+- CI now runs on `octoopi-main` and on pull requests; Ruby pinned to 3.3.11.
+- Regenerated `spec/fixtures/files/jwt.json` with a 2048-bit RSA key (jwt 3.x rejects keys below 2048 bits).
+
+### Removed
+- CodeClimate coverage publish step from CI (service is sunsetting).
+
 ## [3.0.0] - 2023-04-11
 
 ### Added
@@ -152,6 +163,7 @@ Nothing.
 ## [0.1.0] - 2017-04-23
 *Version removed.*
 
+[3.1.0]: https://github.com/octoopi/firebase_id_token/compare/3.0.0...3.1.0
 [3.0.0]: https://github.com/fschuindt/firebase_id_token/compare/2.5.2...3.0.0
 [2.5.2]: https://github.com/fschuindt/firebase_id_token/compare/2.5.1...2.5.2
 [2.5.1]: https://github.com/fschuindt/firebase_id_token/compare/2.5.0...2.5.1

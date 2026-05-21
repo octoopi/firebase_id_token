@@ -14,13 +14,15 @@ Gem::Specification.new do |spec|
     "Tokens. It uses Redis to store Google's x509 certificates and manage "\
     "their expiration time, so you don't need to request Google's API in "\
     "every execution and can access it as fast as reading from memory."
-  spec.homepage      = 'https://github.com/fschuindt/firebase_id_token'
+  spec.homepage      = 'https://github.com/octoopi/firebase_id_token'
   spec.license       = 'MIT'
 
   spec.files         = `git ls-files -z`.split("\x0")
   spec.bindir        = 'exe'
   spec.executables   = spec.files.grep(%r{^exe/}) { |f| File.basename(f) }
   spec.require_paths = ['lib']
+
+  spec.required_ruby_version = '>= 3.2.0'
 
   spec.add_development_dependency 'bundler', '~> 2.4', '>= 2.4.13'
   spec.add_development_dependency 'rake', '~> 13.0', '>= 13.0.6'
@@ -32,8 +34,8 @@ Gem::Specification.new do |spec|
 
   spec.add_runtime_dependency 'redis', '~> 5.0', '>= 5.0.6'
   spec.add_runtime_dependency 'redis-namespace', '~> 1.10'
-  spec.add_dependency 'httparty', '~> 0.21'
-  spec.add_runtime_dependency 'jwt', '~> 2.7'
+  spec.add_runtime_dependency 'httparty', '~> 0.21'
+  spec.add_runtime_dependency 'jwt', '>= 2.7', '< 4.0'
   spec.add_runtime_dependency 'activesupport', '~> 7.0', '>= 7.0.4.3'
   spec.add_runtime_dependency 'json', '~> 2.6', '>= 2.6.3'
 end
