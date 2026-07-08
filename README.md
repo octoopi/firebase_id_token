@@ -4,6 +4,30 @@
 >
 > Released under the original MIT license. No support is offered. If you depend on it, pin to an annotated tag (e.g. `v3.1.0-octoopi`) rather than a branch.
 
+## Cutting a fork release
+
+There is no gem publishing — consumers reference this repo directly from
+their Gemfile by tag:
+
+```ruby
+gem "firebase_id_token", github: "octoopi/firebase_id_token", tag: "v3.1.0-octoopi"
+```
+
+To release: merge to `octoopi-main`, then push an annotated tag on the merge
+commit. Tags are named `v<upstream-version>-octoopi`, matching the upstream
+version in `lib/firebase_id_token/version.rb` (do not invent upstream
+versions that don't exist). For fork-only changes on top of an
+already-tagged upstream version, append a counter: `v3.1.0-octoopi.1`.
+
+```bash
+git checkout octoopi-main && git pull
+git tag -a v3.1.0-octoopi.1 -m "Fork release: <summary>"
+git push origin v3.1.0-octoopi.1
+```
+
+Then update the `tag:` in the consuming app's Gemfile and run
+`bundle update firebase_id_token`.
+
 # Ruby Firebase ID Token verifier
 
 [![Actions Status](https://github.com/fschuindt/firebase_id_token/workflows/Test/badge.svg?branch=master)](https://github.com/fschuindt/firebase_id_token/actions?query=workflow%3ATest)
